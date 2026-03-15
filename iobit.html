@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IObit Uninstaller | Системное ПО</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: #f7f2ea;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #e0cdb2;
+      color: #333;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #fffaf2;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .content h2 {
+      color: #b88c55;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .content h3 {
+      margin-top: 1.5rem;
+    }
+
+    .content p {
+      margin-bottom: 1rem;
+    }
+
+    .content ul {
+      margin-bottom: 1rem;
+      padding-left: 1.2rem;
+    }
+
+    .content img {
+      max-width: 100%;
+      margin: 1rem 0;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin: 2rem 0;
+      text-decoration: none;
+      background: #d6ae7b;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: #bb905a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>IObit Uninstaller</h1>
+    <p>Обзор возможностей и эксперименты по удалению программ в Windows</p>
+  </header>
+
+  <main class="content">
+
+    <h2>1. Общее описание</h2>
+    <p>
+      IObit Uninstaller — это бесплатная программа для удаления приложений в Windows. Она позволяет деинсталлировать 
+      как обычные программы, так и встроенные приложения Windows (UWP), расширения браузеров, а также очищать остаточные файлы и записи в реестре.
+    </p>
+
+    <h2>2. Производитель и версия</h2>
+    <p>
+      Программа разработана китайской компанией <strong>IObit</strong>, основанной в 2004 году.  
+      Первая версия Uninstaller вышла в 2010 году как простое средство удаления. Со временем программа получила дополнительные функции, 
+      включая «Мощное удаление», мониторинг установок и пакетную деинсталляцию.
+    </p>
+    <p>
+      Актуальная версия на 2025 год — <strong>IObit Uninstaller 14.3 Free</strong>, совместима с Windows 7, 8, 10 и 11.
+    </p>
+    <p>
+      Официальный сайт:  
+      <a href="https://www.iobit.com/ru/advanceduninstaller.php" target="_blank">https://www.iobit.com/ru/advanceduninstaller.php</a>
+    </p>
+
+    <h2>3. Интерфейс программы</h2>
+    <p>
+      Главное окно IObit Uninstaller разбито на разделы: <strong>Все программы</strong>, <strong>Пакеты ПО</strong>, 
+      <strong>Недавно установленные</strong>, <strong>Программы Windows</strong>, <strong>Монитор установки</strong> и <strong>Центр действий</strong>.  
+    </p>
+    <p>
+      В центральной части отображается список программ с кнопками удаления. Справа указывается размер, дата установки, 
+      а также предлагается функция «Мощное удаление» после завершения обычной деинсталляции.
+    </p>
+    <img src="images/интерфейс иобит.png" alt="Интерфейс IObit Uninstaller" />
+
+    <h2>4. Экспериментальная часть</h2>
+
+   <h3>4.1 Удаление стандартной программы с остатками</h3>
+<p><strong>Цель:</strong> Проверить, насколько эффективно IObit Uninstaller удаляет обычную программу и очищает связанные с ней остаточные файлы.</p>
+<p><strong>Ход:</strong></p>
+<ul>
+  <li>В списке установленных программ выбрана <strong>Opera Stable 119.0.5497.29</strong>.</li>
+  <li>Нажата кнопка «Деинсталлировать» в правом верхнем углу.</li>
+  <li>Процесс удаления запустился с анимацией и отслеживанием освобождаемого объёма.</li>
+</ul>
+<img src="images/деинсталяц иобит.png" alt="Выбор программы Opera для удаления в IObit" />
+<p>Выбор программы Opera для удаления. Указан общий размер, дата установки и кнопка запуска деинсталляции.</p>
+
+<img src="images/деинст2 иобит.png" alt="Процесс деинсталляции Opera" />
+<p>Во время удаления отображается процесс деинсталляции и объём удаляемых данных. Внизу — кнопка отмены.</p>
+
+<img src="images/удаление иобит.png" alt="Результат удаления и сканирования остатков" />
+<p>По завершении удаления IObit предложил удалить 21 запись в реестре и 927.8 МБ бесполезных файлов. Также отображены дополнительные функции версии Pro.</p>
+
+<p><strong>Результат:</strong> Программа была удалена полностью. Найденные остаточные файлы и ключи в реестре были успешно устранены. Проверка вручную показала, что следов не осталось.</p>
+
+
+    <h3>4.2 Пакетная деинсталляция нескольких программ</h3>
+    <p><strong>Цель:</strong> Оценить удобство и надёжность пакетного удаления нескольких программ с последующей очисткой.</p>
+    <p><strong>Ход:</strong></p>
+    <ul>
+      <li>Выбраны две программы для пакетного удаления.</li>
+      <li>Активирована кнопка «Удалить» — включён режим удаления с остатками.</li>
+      <li>Удаление прошло последовательно с промежуточными окнами сканирования.</li>
+    </ul>
+<img src="images/пакетноеудаление.png" alt="Выбор программы Opera для удаления в IObit" />
+<p>Выбор программ для пакетного удаления. Указан общий размер, дата установки и кнопка запуска деинсталляции.</p>
+<img src="images/пакетноеудаление1.png" alt="Выбор программы Opera для удаления в IObit" />
+<p>Диалоговое окно программы. Подтверждаем удаление.</p>
+<img src="images/пакетноеудаление2.png" alt="Выбор программы Opera для удаления в IObit" />
+<img src="images/пакетноеудаление3.png" alt="Выбор программы Opera для удаления в IObit" />
+Производится последовательное удаление.
+<img src="images/пакетноеудаление4.png" alt="Выбор программы Opera для удаления в IObit" />
+<p>Программа нашла остаточные файлы. Подтверждаем их удаление</p>
+<img src="images/пакетноеудаление5.png" alt="Выбор программы Opera для удаления в IObit" />
+<p>Удаление прошло успешно. Найденные остаточные файлы и ключи в реестре были успешно устранены. Проверка вручную показала, что следов не осталось.</p>
+    <h3>4.3 Удаление встроенного приложения Windows</h3>
+    <p><strong>Цель:</strong> Проверить возможность удаления предустановленного UWP-приложения (например, Xbox).</p>
+    <p><strong>Ход:</strong></p>
+    <ul>
+      <li>Перейдено в раздел «Приложения Windows».</li>
+      <li>Выбрана программа <strong>Xbox</strong>.</li>
+      <li>Запущено удаление с подтверждением.</li>
+      <li>После удаления выполнено сканирование остаточных файлов.</li>
+    </ul>
+<img src="images/иобит3.png" alt="Выбор программы Opera для удаления в IObit" />
+<img src="images/иобит3.1.png" alt="Выбор программы Opera для удаления в IObit" />
+<img src="images/иобит3.2.png" alt="Выбор программы Opera для удаления в IObit" />
+<img src="images/иобит3.3.png" alt="Выбор программы Opera для удаления в IObit" />
+<img src="images/иобит3.4.png" alt="Выбор программы Opera для удаления в IObit" />
+    <p><strong>Результат:</strong> Удаление прошло успешно. Приложение исчезло из меню и настроек, остатки удалены.</p>
+
+    <a href="index.html" class="back-link">← Назад на главную</a>
+
+  </main>
+
+  <footer>
+    &copy; 2025 Софья Арипова | Курсовая работа
+  </footer>
+
+</body>
+</html>
+

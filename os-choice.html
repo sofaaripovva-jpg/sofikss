@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Выбор ОС | Системная среда</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #fdfaf4;
+      color: #3a2e1e;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-header {
+      background: #d8b892;
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .header-content {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .page-header h1 {
+      margin: 0 0 1.5rem;
+      font-size: 2.6rem;
+      font-weight: 500;
+    }
+
+    .page-header p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+
+    main {
+      max-width: 900px;
+      margin: -2rem auto 2rem;
+      background: #fffdf7;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #c49a6c;
+      margin-top: 2rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 2px solid #e6d8c3;
+      padding-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    th, td {
+      border: 1px solid #e0d5c4;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #c49a6c;
+      color: white;
+      font-weight: 500;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fbf6ef;
+    }
+
+    tr:hover {
+      background-color: #f7eee2;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    ul li::before {
+      content: "▹";
+      color: #c49a6c;
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      background: #c49a6c;
+      color: white;
+      padding: 0.7rem 1.4rem;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .back-link:hover {
+      background: #a57b4e;
+    }
+
+    .back-link::before {
+      content: "← ";
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-content">
+      <h1>Выбор операционной системы</h1>
+      <p>
+        Операционная система является основой любой цифровой среды. От неё зависит стабильность, безопасность, производительность и совместимость с программным обеспечением. Ниже представлено сравнение семейств ОС и обоснование выбора Windows 10 Домашняя для выполнения курсовой работы.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Сравнение семейств операционных систем</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Критерий</th>
+          <th>Windows</th>
+          <th>Linux (Ubuntu)</th>
+          <th>macOS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Совместимость с ПО</td>
+          <td>Отличная (все программы, включая Revo и IObit)</td>
+          <td>Ограниченная (через Wine, не все утилиты работают)</td>
+          <td>Только приложения из экосистемы Apple</td>
+        </tr>
+        <tr>
+          <td>Простота для пользователя</td>
+          <td>Максимально простая и привычная</td>
+          <td>Средняя — требует базовое понимание терминала</td>
+          <td>Интуитивна, но со своей логикой</td>
+        </tr>
+        <tr>
+          <td>Безопасность</td>
+          <td>Умеренная, зависит от антивирусов</td>
+          <td>Высокая — архитектура ядра защищена</td>
+          <td>Высокая — строгая политика безопасности</td>
+        </tr>
+        <tr>
+          <td>Настройка и гибкость</td>
+          <td>Средняя (частично через реестр)</td>
+          <td>Максимальная (открытый исходный код)</td>
+          <td>Ограниченная (закрытая экосистема)</td>
+        </tr>
+        <tr>
+          <td>Распространённость</td>
+          <td>~70% всех ПК</td>
+          <td>2–3%</td>
+          <td>~15%</td>
+        </tr>
+        <tr>
+          <td>Совместимость с оборудованием</td>
+          <td>Отличная</td>
+          <td>Требует настройки драйверов</td>
+          <td>Только устройства Apple</td>
+        </tr>
+        <tr>
+          <td>Лицензия</td>
+          <td>Платная (входит в стоимость устройства)</td>
+          <td>Бесплатная</td>
+          <td>Платная (в составе устройств Apple)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Почему выбран Windows 10 Домашняя</h2>
+
+    <ul>
+      <li>Полная совместимость с Revo, IObit, ZipSoft и средствами Windows;</li>
+      <li>Привычный интерфейс, не требует обучения;</li>
+      <li>Хорошо работает даже на слабом оборудовании;</li>
+      <li>Позволяет использовать встроенные системные утилиты без ограничений;</li>
+      <li>Оптимальна для выполнения задач системного администрирования и настройки ПО.</li>
+    </ul>
+
+    <p>
+      Таким образом, Windows 10 Home — это универсальное решение, подходящее для большинства учебных и практических задач.
+    </p>
+
+    <a href="index.html" class="back-link">На главную</a>
+  </main>
+</body>
+</html>

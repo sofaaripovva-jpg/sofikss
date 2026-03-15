@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Файловая система и разметка</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #fdfaf4;
+      color: #3a2e1e;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-header {
+      background: #d8b892;
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .header-content {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .page-header h1 {
+      margin: 0 0 1.5rem;
+      font-size: 2.6rem;
+      font-weight: 500;
+    }
+
+    .page-header p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+
+    main {
+      max-width: 900px;
+      margin: -2rem auto 2rem;
+      background: #fffdf7;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #c49a6c;
+      margin-top: 2rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 2px solid #e6d8c3;
+      padding-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    th, td {
+      border: 1px solid #e0d5c4;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #c49a6c;
+      color: white;
+      font-weight: 500;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fbf6ef;
+    }
+
+    tr:hover {
+      background-color: #f7eee2;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    ul li::before {
+      content: "▹";
+      color: #c49a6c;
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      background: #c49a6c;
+      color: white;
+      padding: 0.7rem 1.4rem;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .back-link:hover {
+      background: #a57b4e;
+    }
+
+    .back-link::before {
+      content: "← ";
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-content">
+      <h1>Файловая система и разметка диска</h1>
+      <p>
+        Выбор файловой системы и способ разметки жёсткого диска — важный этап подготовки программной среды. От него зависит 
+        надёжность хранения данных, совместимость с программами и эффективность работы ОС. Ниже приведено сравнение популярных 
+        файловых систем и обоснование выбора NTFS.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Сравнение файловых систем</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Характеристика</th>
+          <th>NTFS</th>
+          <th>FAT32</th>
+          <th>exFAT</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Максимальный размер файла</td>
+          <td>16 ТБ и более</td>
+          <td>4 ГБ</td>
+          <td>16 ЭБ</td>
+        </tr>
+        <tr>
+          <td>Максимальный размер тома</td>
+          <td>256 ТБ</td>
+          <td>2 ТБ</td>
+          <td>128 ПБ</td>
+        </tr>
+        <tr>
+          <td>Права доступа и шифрование</td>
+          <td>Да (ACL, EFS)</td>
+          <td>Нет</td>
+          <td>Нет</td>
+        </tr>
+        <tr>
+          <td>Журналирование</td>
+          <td>Да</td>
+          <td>Нет</td>
+          <td>Нет</td>
+        </tr>
+        <tr>
+          <td>Совместимость с Windows</td>
+          <td>Полная</td>
+          <td>Полная</td>
+          <td>Полная</td>
+        </tr>
+        <tr>
+          <td>Совместимость с Linux/macOS</td>
+          <td>Ограниченная (только чтение без драйверов)</td>
+          <td>Полная</td>
+          <td>Хорошая</td>
+        </tr>
+        <tr>
+          <td>Рекомендуемое применение</td>
+          <td>Системный диск, установка ПО</td>
+          <td>Флешки, старые устройства</td>
+          <td>Современные USB-накопители, перенос данных</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Почему выбран NTFS</h2>
+
+    <ul>
+      <li>Поддерживает защиту данных, сжатие, шифрование и распределение прав;</li>
+      <li>Позволяет работать с файлами любого объёма (архивы, образы, установщики);</li>
+      <li>Не ограничивает структуру каталогов и позволяет безопасно удалять ПО с очисткой хвостов;</li>
+      <li>Полностью поддерживается в Windows 10, используемой в курсовой работе;</li>
+      <li>Обеспечивает надёжность при работе с реестром, логами и виртуальными машинами.</li>
+    </ul>
+
+       <h2>Разметка виртуального диска</h2>
+
+    <p>
+      Для проведения экспериментов был создан виртуальный диск объёмом <strong>40 ГБ</strong>. Он размечен как один основной 
+      раздел с файловой системой <strong>NTFS</strong>. Разметка выполнена с помощью стандартного средства 
+      <em>«Управление дисками»</em> в Windows 10.
+    </p>
+
+    <p>
+      Такая конфигурация позволяет минимизировать возможные ошибки при установке программ, упростить очистку остатков 
+      после удаления и гарантировать совместимость со всеми средствами системного администрирования, рассматриваемыми в курсовой работе.
+    </p>
+
+
+    <a href="index.html" class="back-link">На главную</a>
+  </main>
+</body>
+</html>

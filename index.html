@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Системное ПО – Софья Арипова</title>
+  <meta name="author" content="Софья Арипова" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f2ea;
+      --card: #fffaf2;
+      --accent: #d6ae7b;
+      --text: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('images/hero.png') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 5rem 1rem;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.3rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .img-box {
+      background: #fff;
+      height: 160px;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Системное администрирование</h1>
+    <p>Исследование средств по установке и удалению программного обеспечения и по управлению процессами в ОС</p>
+  </header>
+
+  <section>
+    <h2>Средства установки и удаления программ</h2>
+    <div class="card-grid">
+      <a href="revo.html" class="card">
+        <div class="img-box">
+          <img src="images/revo-main.png" alt="Revo Uninstaller" />
+        </div>
+        <h3>Revo Uninstaller Pro</h3>
+        <p>Полное удаление программ и очистка «хвостов» в реестре и системе.</p>
+      </a>
+
+      <a href="iobit.html" class="card">
+        <div class="img-box">
+          <img src="images/iobit-main.png" alt="IObit Uninstaller" />
+        </div>
+        <h3>IObit Uninstaller</h3>
+        <p>Быстрая деинсталляция, удаление UWP-приложений и плагинов браузера.</p>
+      </a>
+
+      <a href="zipsoft.html" class="card">
+        <div class="img-box">
+          <img src="images/zipsoft-main.png" alt="ZipSoft Uninstaller" />
+        </div>
+        <h3>ZSoft Uninstaller</h3>
+        <p>Простой, портативный деинсталлятор без установки и рекламы.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Средства управления процессами в ОС</h2>
+    <div class="card-grid">
+      <a href="anvir.html" class="card">
+        <div class="img-box">
+          <img src="images/anvir-main.png" alt="AnVir Task Manager" />
+        </div>
+        <h3>AnVir Task Manager</h3>
+        <p>Расширенный диспетчер задач с управлением автозагрузкой и безопасностью процессов.</p>
+      </a>
+
+      <a href="procexpl.html" class="card">
+        <div class="img-box">
+          <img src="images/system-explorer.png" alt="ProcessExplorer" />
+        </div>
+        <h3>ProcessExplorer</h3>
+        <p>Анализ автозапуска, мониторинг ресурсов, база доверенных процессов.</p>
+      </a>
+
+      <a href="taskmgr.html" class="card">
+        <div class="img-box">
+          <img src="images/taskmgr.png" alt="Диспетчер задач" />
+        </div>
+        <h3>Диспетчер задач Windows</h3>
+        <p>Стандартный инструмент Windows для управления текущими задачами.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Системная среда</h2>
+    <div class="card-grid">
+      <a href="os-choice.html" class="card" style="text-align: center; display: flex; align-items: center; justify-content: center; height: 100px;">
+        <h3>Выбор операционной системы</h3>
+      </a>
+
+      <a href="fs-disk.html" class="card" style="text-align: center; display: flex; align-items: center; justify-content: center; height: 100px;">
+        <h3>Выбор ФС и разметка диска</h3>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Софья Арипова | Курсовая работа по системному администрированию
+  </footer>
+</body>
+</html>
+
